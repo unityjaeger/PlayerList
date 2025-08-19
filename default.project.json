@@ -1,0 +1,9 @@
+{
+  "name": "player_list",
+  "tree": {
+    "$path": "src",
+    "DevPackages": {
+      "$path": "DevPackages"
+    }
+  }
+}
